@@ -1,0 +1,17 @@
+{% assign notes = site.posts %}
+{% if include.limit %}{% assign notes = site.posts | slice: 0, include.limit %}{% endif %}
+{% if notes.size > 0 %}
+<ul class="list">
+  {% for post in notes %}
+  <li>
+    <a class="item" href="{{ post.url | relative_url }}">
+      <span class="item__title">{{ post.title }}</span>
+      <time class="item__meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      {% if post.description %}<p class="item__desc">{{ post.description }}</p>{% endif %}
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted-note">No notes yet. The first one is on the way.</p>
+{% endif %}

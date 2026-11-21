@@ -1,0 +1,29 @@
+---
+layout: default
+hero: true
+---
+<div class="wrap">
+  <section class="section" aria-labelledby="about">
+    {% include section-label.html text="About" id="about" %}
+    <p class="lede">I'm a senior cloud engineer in regional NSW. Most of my work is AWS alongside on-prem infrastructure: hybrid platforms that need to stay up, stay understandable and stay affordable. I tend to pick the boring, reliable option.</p>
+  </section>
+
+  <section class="section" aria-labelledby="built">
+    {% include section-label.html text="Things I've built" id="built" %}
+    {% include projects.html %}
+  </section>
+
+  <section class="section" aria-labelledby="notes">
+    {% include section-label.html text="Notes" id="notes" %}
+    {% include notes-list.html limit=3 %}
+    <p class="muted-note"><a class="dest" href="{{ '/notes/' | relative_url }}">All notes {% include arrow.svg size=14 %}</a></p>
+  </section>
+
+  <section class="section" aria-labelledby="contact">
+    {% include section-label.html text="Contact" id="contact" %}
+    <ul class="list">
+      <li><a class="item" href="{{ site.linkedin_url }}"><span class="item__title dest">LinkedIn {% include arrow.svg size=16 %}</span><span class="item__meta">linkedin.com/in/chris-bateman1</span></a></li>
+      <li><a class="item" href="https://chrisb.cloud"><span class="item__title dest">Website {% include arrow.svg size=16 %}</span><span class="item__meta">chrisb.cloud</span></a></li>
+    </ul>
+  </section>
+</div>

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="wrap">
+  <header class="post__header">
+    {% include section-label.html text="Note" %}
+    <h1 class="post__title">{{ page.title }}</h1>
+    <time class="post__date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+  </header>
+  <div class="post__body">
+    {{ content }}
+  </div>
+</article>
