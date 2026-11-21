@@ -1,0 +1,18 @@
+<ul class="list">
+  {% for p in site.data.projects %}
+  <li>
+    {% if p.url != "" and p.placeholder != true %}
+    <a class="item" href="{{ p.url }}">
+      <span class="item__title dest">{{ p.name }} {% include arrow.svg size=16 %}</span>
+      <p class="item__desc">{{ p.summary }}</p>
+    </a>
+    {% else %}
+    <div class="item">
+      <h3 class="item__title">{{ p.name }}</h3>
+      <span class="item__meta">Write-up coming</span>
+      <p class="item__desc">{{ p.summary }}</p>
+    </div>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>

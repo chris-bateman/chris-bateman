@@ -1,0 +1,26 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead{% if page.hero %} masthead--hero{% endif %}">
+  <div class="wrap">
+    {% if page.hero %}
+    <div class="hero">
+      <div class="hero__text">
+        <span class="rise" style="--i:0">{% include arrow.svg size=56 class="hero__mark" %}</span>
+        <h1 class="wordmark wordmark--hero rise" style="--i:1">Chris.</h1>
+        <p class="hero__name rise" style="--i:2">Christopher Bateman</p>
+        <p class="hero__title rise" style="--i:3">{{ site.job_title }}</p>
+      </div>
+      {% if site.photo != "" %}
+      <img class="hero__photo rise" style="--i:2" src="{{ site.photo | relative_url }}" alt="Christopher Bateman" width="280" height="280">
+      {% endif %}
+    </div>
+    {% else %}
+    <a class="wordmark wordmark--bar" href="{{ '/' | relative_url }}">Chris.</a>
+    {% endif %}
+    <nav class="nav{% if page.hero %} rise{% endif %}" style="--i:4" aria-label="Main">
+      {% assign here = page.url %}
+      <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/now/' | relative_url }}"{% if here == '/now/' %} aria-current="page"{% endif %}>Now</a>
+      <a href="{{ '/notes/' | relative_url }}"{% if here contains '/notes/' %} aria-current="page"{% endif %}>Notes</a>
+    </nav>
+  </div>
+</header>

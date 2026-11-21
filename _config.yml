@@ -1,0 +1,48 @@
+title: Chris Bateman
+tagline: Senior Cloud Engineer
+description: >-
+  Christopher Bateman, Senior Cloud Engineer in regional NSW, Australia.
+  AWS and on-prem hybrid infrastructure, platform engineering, and notes on
+  boring, reliable choices.
+url: "https://chrisb.cloud"
+lang: en_AU
+author:
+  name: Christopher Bateman
+  url: "https://chrisb.cloud"
+
+# Used by jekyll-seo-tag for structured data.
+social:
+  name: Christopher Bateman
+  links:
+    - "https://www.linkedin.com/in/chris-bateman1"
+
+linkedin_url: "https://www.linkedin.com/in/chris-bateman1"
+job_title: Senior Cloud Engineer, Australia
+
+# Optional: path to a square photo (e.g. /assets/img/chris.jpg). Leave empty to hide.
+photo: ""
+
+# Cloudflare Web Analytics beacon token. Leave empty to disable the beacon.
+cloudflare_beacon_token: ""
+
+# Google Search Console verification token (content of the meta tag). Empty to skip.
+google_site_verification: ""
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+permalink: /notes/:year/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

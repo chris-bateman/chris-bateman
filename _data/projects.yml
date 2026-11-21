@@ -1,0 +1,11 @@
+# Things I've built. Set `url` when a write-up or repo exists;
+# entries with `placeholder: true` show as "Write-up coming".
+- name: AWS AI posture scanner
+  summary: A read-only report on Bedrock and SageMaker governance across AWS accounts.
+  placeholder: true
+  url: ""
+
+- name: AI use-case register
+  summary: Governance as code for recording and reviewing AI use cases.
+  placeholder: true
+  url: ""
